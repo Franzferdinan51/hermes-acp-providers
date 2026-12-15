@@ -1,0 +1,14 @@
+name: acp-providers
+version: 0.1.0
+description: "Configure ACP CLI providers (Muse Code, Gemini CLI, OpenCode, Grok Build, Copilot CLI, Claude adapter, custom) from a Hermes Desktop page and sidebar entry, test the ACP handshake, and install each one as a Hermes model-provider plugin driven by the CLI's own login."
+author: Franzferdinan51
+license: MIT
+kind: standalone
+manifest_version: 2
+api_version: 1
+tags: [acp, providers, models, desktop, sidebar]
+provides_tools:
+  - acp_providers_list
+  - acp_provider_sync
+provides_hooks: []
+requires_env: []

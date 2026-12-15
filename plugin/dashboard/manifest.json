@@ -1,0 +1,8 @@
+{
+  "name": "acp-providers",
+  "api": "plugin_api.py",
+  "label": "ACP Providers",
+  "description": "Configure ACP CLI providers (Muse Code, Gemini CLI, OpenCode, Grok Build, Copilot CLI, Claude adapter, custom) and install them as Hermes model providers.",
+  "version": "0.1.0",
+  "tab": {}
+}

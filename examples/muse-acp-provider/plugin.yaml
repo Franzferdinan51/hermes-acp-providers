@@ -1,0 +1,5 @@
+name: muse-acp
+kind: model-provider
+version: 0.1.0
+description: "Muse Code over ACP (managed by acp-providers)"
+author: acp-providers
